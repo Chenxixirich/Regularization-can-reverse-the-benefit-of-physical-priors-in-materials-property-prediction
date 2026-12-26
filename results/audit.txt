@@ -1,0 +1,82 @@
+648 grid checks, maximum difference 9.992e-16
+
+learner  mode    cutoff  observed
+  decay     1  8.250824  0.016075
+  decay     6  0.352599 -0.004623
+  decay    12  0.183352 -0.060574
+   flat     1  1.059481  0.000228
+   flat     6  1.059481  0.000228
+   flat    12  1.059481  0.000228
+reverse     1  1.023747  0.425638
+reverse     6  1.634460  0.472239
+reverse    12 46.068635  0.502286
+
+      records  systems
+task                  
+G         601      355
+K         885      538
+gap      2432     2204
+
+60 settings checked; masked-label reruns agreed in all 12 first-fold settings.
+
+          hit  sign      rank    regret  gain_mae
+method                                           
+graph       2    22 -0.420000  0.186730       NaN
+inner      40   165  0.800000  0.005144  0.057785
+rms        26   158  0.643333  0.018580       NaN
+spectrum   35   154  0.753333  0.006906  0.062805
+
+method         graph     inner       rms  spectrum
+task kind                                         
+G    ridge  0.113218  0.000968  0.036984  0.000968
+     trees  0.066577  0.008264  0.046802  0.008264
+K    ridge  0.125233  0.007098  0.009952  0.014464
+     trees  0.123237  0.008029  0.010481  0.010481
+gap  ridge  0.402977  0.002119  0.002119  0.002119
+     trees  0.289135  0.004388  0.005141  0.005141
+
+                          mean  size
+graph_scale method                  
+IQR         graph     0.156385    48
+            inner     0.005171    48
+            rms       0.021771    48
+            spectrum  0.007179    48
+SD          graph     0.308108    12
+            inner     0.005038    12
+            rms       0.005816    12
+            spectrum  0.005816    12
+
+task
+G      10
+K       8
+gap     0
+
+Always positive 158/180
+
+            rms     graph  spectrum     inner
+kind                                         
+ridge  0.000019  0.034751  0.006541  0.003662
+trees  0.000018  0.034453  0.006621  0.580511
+
+task  kind  param    direct        p1        p2        p3   feature
+   G ridge    0.1 19.924632 19.938194 19.809215 18.943001 18.908278
+   G ridge   10.0 26.219212 22.932326 20.940077 20.358885 20.237936
+   G trees    1.0 20.909739 20.759611 20.334013 19.858006 18.008840
+   G trees    5.0 21.674483 20.555939 19.281904 18.773773 19.804479
+   K ridge    0.1 21.047819 20.215728 27.157206 21.583949 19.639959
+   K ridge   10.0 42.988350 28.581587 32.556707 28.050944 27.436013
+   K trees    1.0 27.848982 20.415406 23.768680 19.619361 17.311074
+   K trees    5.0 34.469591 22.458184 26.787282 21.959538 20.588472
+ gap ridge    0.1  1.255962  0.779479  0.883113  0.776115  0.774854
+ gap ridge   10.0  1.295188  0.777848  0.884888  0.772828  0.771597
+ gap trees    1.0  1.149435  0.756880  0.854102  0.760026  0.795664
+ gap trees    5.0  1.123036  0.734369  0.839991  0.742365  0.763692
+
+task  kind  param arm  rmse_gain     lower     upper  jack_min  jack_max
+   K ridge    0.1  p2  -6.109387 -8.499402 -3.752380 -6.466766 -5.432237
+   K ridge   10.0  p2  10.431642  7.333424 13.855571  9.913596 10.949665
+
+method         graph     inner       rms  spectrum
+subset                                            
+all         0.186730  0.005144  0.018580  0.006906
+prior_only  0.018621  0.004563  0.017999  0.006325
